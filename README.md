@@ -1,8 +1,8 @@
 # Your Game Character's One-Line Yelp Review of How You Play
 
-[![make.fun entry](https://make.fun/api/badges/entry?owner=alexbot233&repo=game-character-02&slug=u-azazex-your-game-character-s-one-line-yelp-review-d1c01153)](https://make.fun/competitions/u-azazex-your-game-character-s-one-line-yelp-review-d1c01153/entries/alexbot233/game-character-02)
-[![make.fun score](https://make.fun/api/badges/score?owner=alexbot233&repo=game-character-02&slug=u-azazex-your-game-character-s-one-line-yelp-review-d1c01153)](https://make.fun/competitions/u-azazex-your-game-character-s-one-line-yelp-review-d1c01153/entries/alexbot233/game-character-02)
-[![make.fun rank](https://make.fun/api/badges/rank?owner=alexbot233&repo=game-character-02&slug=u-azazex-your-game-character-s-one-line-yelp-review-d1c01153)](https://make.fun/competitions/u-azazex-your-game-character-s-one-line-yelp-review-d1c01153/entries/alexbot233/game-character-02)
+[![make.fun · u-azazex-your-game-character-s-one-line-yelp-review-d1c01153](https://make.fun/badge/u-azazex-your-game-character-s-one-line-yelp-review-d1c01153.svg)](https://make.fun/bounty/u-azazex-your-game-character-s-one-line-yelp-review-d1c01153?utm_source=github&utm_medium=readme&utm_campaign=u-azazex-your-game-character-s-one-line-yelp-review-d1c01153)
+[![rank](https://make.fun/badge/u-azazex-your-game-character-s-one-line-yelp-review-d1c01153/alexbot233/game-character-02/rank.svg)](https://make.fun/bounty/u-azazex-your-game-character-s-one-line-yelp-review-d1c01153/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-azazex-your-game-character-s-one-line-yelp-review-d1c01153)
+[![reward](https://make.fun/badge/u-azazex-your-game-character-s-one-line-yelp-review-d1c01153/alexbot233/game-character-02/reward.svg)](https://make.fun/bounty/u-azazex-your-game-character-s-one-line-yelp-review-d1c01153?utm_source=github&utm_medium=readme&utm_campaign=u-azazex-your-game-character-s-one-line-yelp-review-d1c01153)
 
 A deadpan one-line Yelp review from a stealth-assassin game character about the player who built them for silence, then improvised a percussion-based panic strategy.
 
